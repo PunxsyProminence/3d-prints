@@ -1,0 +1,9 @@
+*.3mf
+*.gcode
+*.bgcode
+__pycache__/
+*.pyc
+.claude/settings.local.json
+Thumbs.db
+desktop.ini
+LOCAL.md

@@ -1,0 +1,20 @@
+{
+ "tag": "plate36-0.08",
+ "copies": 1,
+ "wall_s": 17,
+ "exit": 0,
+ "hours": 6.72,
+ "hours_each": 6.72,
+ "grams": "70.37",
+ "grams_by_tool": "70.37",
+ "changes": null,
+ "layers": "76",
+ "ignored": {},
+ "not_echoed": [],
+ "outside": [
+  "false"
+ ],
+ "warnings": [
+  "bed_temperature_too_high_than_filament"
+ ]
+}

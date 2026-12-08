@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(//c/Dev/3d-shop/printers/secrets.local.json)",
+      "Read(//c/Dev/ppbf-platform/**/.env*)",
+      "Edit(//c/Dev/3d-shop/**)",
+      "Edit(//c/Dev/3d-printing/**)",
+      "Edit(//c/Dev/ppbf-platform/**)",
+      "Edit(//c/Users/jason/Downloads/**)"
+    ]
+  }
+}
